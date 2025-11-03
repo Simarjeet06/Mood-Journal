@@ -11,7 +11,7 @@ import SwiftUI
 struct Mood_JournalApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
         }
     }
 }

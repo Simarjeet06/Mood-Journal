@@ -6,3 +6,7 @@
 //
 
 import Foundation
+
+enum HomeConstants{
+    static let wellBeingRatingOptions:[Int] = [1,2,3,4,5]
+}
